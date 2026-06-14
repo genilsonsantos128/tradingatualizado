@@ -1,0 +1,552 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TradingGNRE — Gestão Automatizada de GNREs</title>
+  <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="navbar-logo">
+        <img src="assets/images/logo.png" alt="TradingGNRE" class="logo-img" onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='flex'"/>
+        <div class="logo-placeholder" id="logo-fallback" style="display:none">TG</div>
+        <div class="logo-text">Trading<span>GNRE</span></div>
+      </div>
+      <ul class="navbar-links">
+        <li><a href="#solucao">Solução</a></li>
+        <li><a href="#como-funciona">Como Funciona</a></li>
+        <li><a href="#planos">Planos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <div class="navbar-cta">
+        <a href="https://wa.me/5562998536146" target="_blank" class="btn btn-primary">
+          <i class="fab fa-whatsapp"></i> Falar com Consultor
+        </a>
+      </div>
+      <button class="menu-toggle" id="menuToggle">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose"><i class="fas fa-times"></i></button>
+    <a href="#solucao" class="mobile-link">Solução</a>
+    <a href="#como-funciona" class="mobile-link">Como Funciona</a>
+    <a href="#planos" class="mobile-link">Planos</a>
+    <a href="#sobre" class="mobile-link">Sobre</a>
+    <a href="#contato" class="mobile-link">Contato</a>
+    <a href="https://wa.me/5562998536146" target="_blank" class="btn btn-whatsapp mt-16">
+      <i class="fab fa-whatsapp"></i> Falar com Consultor
+    </a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fas fa-bolt"></i> Automação Fiscal Inteligente
+          </div>
+          <h1 class="hero-title">
+            Cansado de perder horas<br/><span>gerando GNREs</span><br/>manualmente?
+          </h1>
+          <p class="hero-subtitle">
+            O TradingGNRE automatiza toda a geração, conferência e pagamento das suas guias GNRE em minutos — sem erros, sem retrabalho e com total segurança fiscal.
+          </p>
+          <div class="hero-actions">
+            <a href="#contato" class="btn btn-primary">
+              <i class="fas fa-calendar-check"></i> Agendar Demo Gratuita
+            </a>
+            <a href="#planos" class="btn btn-outline">
+              <i class="fas fa-tag"></i> Ver Planos
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="hero-stat-value">100%</div>
+              <div class="hero-stat-label">Automático</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value"><20min</div>
+              <div class="hero-stat-label">Para pagar</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value">0</div>
+              <div class="hero-stat-label">Erros manuais</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-value">3</div>
+              <div class="hero-stat-label">Planos flexíveis</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-title">📊 Painel TradingGNRE</div>
+            <div class="hero-card-stat">1.000</div>
+            <div class="hero-card-desc">GNREs geradas este mês</div>
+            <div class="progress-label"><span>Processamento automático</span><span>98%</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width:98%"></div></div>
+            <div class="progress-label"><span>Pagamentos efetuados</span><span>100%</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width:100%"></div></div>
+            <div class="progress-label"><span>Conformidade SEFAZ</span><span>100%</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width:100%"></div></div>
+            <div class="status-badge">
+              <span class="status-dot"></span> Sistema operando normalmente
+            </div>
+          </div>
+          <div class="float-tag float-1">
+            <i class="fas fa-check-circle"></i> GNRE gerada com sucesso!
+          </div>
+          <div class="float-tag float-2">
+            <i class="fas fa-lock"></i> Pagamento confirmado — BB
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DORES ===== -->
+  <section class="section dores" id="solucao">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">Os problemas do processo manual</span>
+        <h2 class="section-title">Você já passou por algum <span>desses problemas?</span></h2>
+        <p class="section-subtitle">O processo manual de geração de GNREs é cheio de armadilhas que custam tempo, dinheiro e reputação.</p>
+      </div>
+      <div class="dores-grid animate-children">
+        <div class="dor-card">
+          <div class="dor-icon"><i class="fas fa-keyboard"></i></div>
+          <div>
+            <div class="dor-title">Preenchimento incorreto</div>
+            <div class="dor-desc">Valor do imposto, número da NF ou chave NFe digitados errado invalidam todo o processo.</div>
+          </div>
+        </div>
+        <div class="dor-card">
+          <div class="dor-icon"><i class="fas fa-redo-alt"></i></div>
+          <div>
+            <div class="dor-title">Retrabalho constante</div>
+            <div class="dor-desc">Uma informação errada e todo o processo precisa ser refeito, travando as entregas.</div>
+          </div>
+        </div>
+        <div class="dor-card">
+          <div class="dor-icon"><i class="fas fa-money-bill-wave"></i></div>
+          <div>
+            <div class="dor-title">Pagamentos indevidos</div>
+            <div class="dor-desc">Valor errado gera pagamentos acima do necessário — prejuízo direto e irreversível.</div>
+          </div>
+        </div>
+        <div class="dor-card">
+          <div class="dor-icon"><i class="fas fa-unlink"></i></div>
+          <div>
+            <div class="dor-title">Notas não reconhecidas</div>
+            <div class="dor-desc">Chave NFe errada faz a GNRE não ser vinculada corretamente à nota fiscal.</div>
+          </div>
+        </div>
+        <div class="dor-card">
+          <div class="dor-icon"><i class="fas fa-exclamation-triangle"></i></div>
+          <div>
+            <div class="dor-title">Multas por atraso</div>
+            <div class="dor-desc">Cada erro ou demora no preenchimento pode gerar vencimentos perdidos e multas.</div>
+          </div>
+        </div>
+        <div class="dor-card">
+          <div class="dor-icon"><i class="fas fa-battery-quarter"></i></div>
+          <div>
+            <div class="dor-title">Queda de produtividade</div>
+            <div class="dor-desc">Equipe desgastada resolvendo falhas simples, longe das tarefas estratégicas.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMO FUNCIONA ===== -->
+  <section class="section como-funciona" id="como-funciona">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">Como funciona</span>
+        <h2 class="section-title">Simples, rápido e <span>totalmente automatizado</span></h2>
+        <p class="section-subtitle">Em 3 etapas integradas, o TradingGNRE resolve tudo que antes levava horas.</p>
+      </div>
+      <div class="steps animate-children">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <div class="step-icon"><i class="fas fa-file-import"></i></div>
+          <div class="step-title">Importação Automática de XML</div>
+          <div class="step-desc">Captura os XMLs das suas notas fiscais e comunica com a API da SEFAZ, gerando GNREs com precisão e sem duplicidade.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <div class="step-icon"><i class="fas fa-credit-card"></i></div>
+          <div class="step-title">Pagamento via Banco do Brasil</div>
+          <div class="step-desc">Integrado à API do Banco do Brasil, realiza pagamento automático das guias em até 20 minutos, sem acesso manual.</div>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <div class="step-icon"><i class="fas fa-chart-bar"></i></div>
+          <div class="step-title">Gestão e Integração com ERP</div>
+          <div class="step-desc">Consulte GNREs com filtros inteligentes, gere relatórios e exporte em JSON/TXT para o financeiro do seu ERP.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BENEFÍCIOS ===== -->
+  <section class="section beneficios" id="beneficios">
+    <div class="container">
+      <div class="beneficios-grid">
+        <div class="beneficios-content">
+          <span class="section-tag">Benefícios</span>
+          <h2 class="section-title">A era do trabalho manual<br/><span>ficou para trás</span></h2>
+          <p class="section-subtitle" style="margin-bottom:36px">TradingGNRE elimina retrabalho, reduz mão de obra e maximiza a eficiência fiscal.</p>
+          <div class="beneficio-item">
+            <div class="beneficio-icon"><i class="fas fa-bolt"></i></div>
+            <div>
+              <div class="beneficio-title">Geração e pagamento automáticos</div>
+              <div class="beneficio-desc">Sem erros, sem atrasos, sem duplicidade e com autenticação de pagamento.</div>
+            </div>
+          </div>
+          <div class="beneficio-item">
+            <div class="beneficio-icon"><i class="fas fa-tachometer-alt"></i></div>
+            <div>
+              <div class="beneficio-title">Gestão fácil e eficiente</div>
+              <div class="beneficio-desc">Interface intuitiva com relatórios para controle administrativo, contábil e financeiro.</div>
+            </div>
+          </div>
+          <div class="beneficio-item">
+            <div class="beneficio-icon"><i class="fas fa-shield-alt"></i></div>
+            <div>
+              <div class="beneficio-title">Segurança total dos dados</div>
+              <div class="beneficio-desc">Instalado localmente. Seus dados e certificado digital ficam sob sua proteção.</div>
+            </div>
+          </div>
+          <div class="beneficio-item">
+            <div class="beneficio-icon"><i class="fas fa-plug"></i></div>
+            <div>
+              <div class="beneficio-title">Integração com seu ERP</div>
+              <div class="beneficio-desc">Exportação em JSON e TXT para compatibilidade total com o software da empresa.</div>
+            </div>
+          </div>
+        </div>
+        <div class="beneficios-visual">
+          <div class="bv-title">📈 Resultados com TradingGNRE</div>
+          <div class="bv-metric"><span class="bv-metric-label">Tempo de geração</span><span class="bv-metric-value">-95% <span class="bv-metric-badge">↑ eficiência</span></span></div>
+          <div class="bv-metric"><span class="bv-metric-label">Erros de preenchimento</span><span class="bv-metric-value">Zero ✓</span></div>
+          <div class="bv-metric"><span class="bv-metric-label">Pagamentos automatizados</span><span class="bv-metric-value">100%</span></div>
+          <div class="bv-metric"><span class="bv-metric-label">Prazo de pagamento</span><span class="bv-metric-value"><20 min</span></div>
+          <div class="bv-metric"><span class="bv-metric-label">Conformidade SEFAZ</span><span class="bv-metric-value">Garantida ✓</span></div>
+          <div class="bv-metric"><span class="bv-metric-label">Segurança dos dados</span><span class="bv-metric-value">Local + Cert. Digital</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PLANOS ===== -->
+  <section class="section planos" id="planos">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">Planos e Investimento</span>
+        <h2 class="section-title">Escolha o plano ideal<br/><span>para sua empresa</span></h2>
+        <p class="section-subtitle">Planos flexíveis de acordo com o volume mensal de GNREs da sua empresa.</p>
+      </div>
+      <div class="planos-grid animate-children">
+
+        <div class="plano-card">
+          <div class="plano-icon">🥉</div>
+          <div class="plano-name">Bronze</div>
+          <div class="plano-gnres">Até <span>100 GNREs</span>/mês</div>
+          <div class="plano-price-value">Sob consulta</div>
+          <ul class="plano-features">
+            <li><i class="fas fa-check"></i> Geração automática via SEFAZ</li>
+            <li><i class="fas fa-check"></i> Pagamentos via Banco do Brasil</li>
+            <li><i class="fas fa-check"></i> Exportação JSON/TXT para ERP</li>
+            <li><i class="fas fa-check"></i> Suporte especializado</li>
+            <li><i class="fas fa-check"></i> Instalação local segura</li>
+          </ul>
+          <a href="https://wa.me/5562998536146" target="_blank" class="btn btn-outline btn-full">
+            <i class="fab fa-whatsapp"></i> Solicitar Proposta
+          </a>
+        </div>
+
+        <div class="plano-card featured">
+          <div class="plano-badge-top">⭐ Mais Popular</div>
+          <div class="plano-icon">🥈</div>
+          <div class="plano-name">Prata</div>
+          <div class="plano-gnres">Até <span>500 GNREs</span>/mês</div>
+          <div class="plano-price-value">Sob consulta</div>
+          <ul class="plano-features">
+            <li><i class="fas fa-check"></i> Geração automática via SEFAZ</li>
+            <li><i class="fas fa-check"></i> Pagamentos via Banco do Brasil</li>
+            <li><i class="fas fa-check"></i> Exportação JSON/TXT para ERP</li>
+            <li><i class="fas fa-check"></i> Suporte especializado</li>
+            <li><i class="fas fa-check"></i> Instalação local segura</li>
+            <li><i class="fas fa-check"></i> Treinamento da equipe</li>
+          </ul>
+          <a href="https://wa.me/5562998536146" target="_blank" class="btn btn-primary btn-full">
+            <i class="fab fa-whatsapp"></i> Solicitar Proposta
+          </a>
+        </div>
+
+        <div class="plano-card">
+          <div class="plano-icon">🥇</div>
+          <div class="plano-name">Ouro</div>
+          <div class="plano-gnres">Até <span>1.000 GNREs</span>/mês</div>
+          <div class="plano-price-value">Sob consulta</div>
+          <ul class="plano-features">
+            <li><i class="fas fa-check"></i> Geração automática via SEFAZ</li>
+            <li><i class="fas fa-check"></i> Pagamentos via Banco do Brasil</li>
+            <li><i class="fas fa-check"></i> Exportação JSON/TXT para ERP</li>
+            <li><i class="fas fa-check"></i> Suporte prioritário</li>
+            <li><i class="fas fa-check"></i> Instalação local segura</li>
+            <li><i class="fas fa-check"></i> Treinamento completo</li>
+            <li><i class="fas fa-check"></i> CNPJ adicional (+10%)</li>
+          </ul>
+          <a href="https://wa.me/5562998536146" target="_blank" class="btn btn-outline btn-full">
+            <i class="fab fa-whatsapp"></i> Solicitar Proposta
+          </a>
+          <p class="plano-note">* CNPJ adicional: +10% sobre o valor da implantação.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INTEGRAÇÕES ===== -->
+  <section class="section integracoes">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-tag">Integrações</span>
+        <h2 class="section-title">Conectado às principais <span>plataformas</span></h2>
+        <p class="section-subtitle">O TradingGNRE se integra com os sistemas que você já utiliza.</p>
+      </div>
+      <div class="integ-grid animate-children">
+        <div class="integ-card">
+          <div class="integ-icon"><i class="fas fa-landmark"></i></div>
+          <div class="integ-name">Banco do Brasil</div>
+          <div class="integ-desc">Pagamentos automáticos via API oficial</div>
+        </div>
+        <div class="integ-card">
+          <div class="integ-icon"><i class="fas fa-file-invoice"></i></div>
+          <div class="integ-name">SEFAZ</div>
+          <div class="integ-desc">Geração precisa via API da SEFAZ</div>
+        </div>
+        <div class="integ-card">
+          <div class="integ-icon"><i class="fas fa-code"></i></div>
+          <div class="integ-name">ERP via JSON</div>
+          <div class="integ-desc">Exportação em formato JSON</div>
+        </div>
+        <div class="integ-card">
+          <div class="integ-icon"><i class="fas fa-file-alt"></i></div>
+          <div class="integ-name">ERP via TXT</div>
+          <div class="integ-desc">Exportação em formato TXT</div>
+        </div>
+        <div class="integ-card">
+          <div class="integ-icon"><i class="fas fa-file-code"></i></div>
+          <div class="integ-name">XML de NF-e</div>
+          <div class="integ-desc">Importação automática de notas fiscais</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE ===== -->
+  <section class="section sobre" id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-text">
+          <span class="section-tag">Sobre nós</span>
+          <h2 class="section-title">Trading <span>Consult</span></h2>
+          <p>Somos especializados em tecnologias e soluções que tornam a gestão de tributos estaduais mais eficiente, segura e simples para as empresas.</p>
+          <p>Com expertise em integração de sistemas e automação de processos, desenvolvemos o TradingGNRE — eliminando retrabalho, erros e burocracias.</p>
+          <p>Nosso diferencial está na automação total com instalação local, garantindo que seus dados e certificado digital fiquem sempre sob sua proteção.</p>
+          <div class="sobre-info">
+            <div class="sobre-info-item"><i class="fas fa-building"></i> Trading Consultoria Empresarial LTDA</div>
+            <div class="sobre-info-item"><i class="fas fa-id-card"></i> CNPJ: 37.173.160/0001-42</div>
+            <div class="sobre-info-item"><i class="fas fa-map-marker-alt"></i> R. Senador Jaime, 453 — Campinas, Goiânia - GO</div>
+            <div class="sobre-info-item"><i class="fas fa-envelope"></i> comercial@tradingconsult.com.br</div>
+          </div>
+        </div>
+        <div class="sobre-visual">
+          <div class="sobre-stat-grid">
+            <div class="sobre-stat"><div class="sobre-stat-value">3</div><div class="sobre-stat-label">Planos disponíveis</div></div>
+            <div class="sobre-stat"><div class="sobre-stat-value">100%</div><div class="sobre-stat-label">Automatizado</div></div>
+            <div class="sobre-stat"><div class="sobre-stat-value">1k+</div><div class="sobre-stat-label">GNREs/mês (Ouro)</div></div>
+            <div class="sobre-stat"><div class="sobre-stat-value">0</div><div class="sobre-stat-label">Erros de geração</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-banner">
+    <div class="container">
+      <span class="section-tag">Transforme sua gestão fiscal</span>
+      <h2 class="section-title">Pronto para eliminar o retrabalho<br/><span>de uma vez por todas?</span></h2>
+      <p class="section-subtitle">Agende uma demonstração gratuita e veja na prática como o TradingGNRE transforma sua gestão fiscal.</p>
+      <div class="cta-actions">
+        <a href="https://wa.me/5562998536146" target="_blank" class="btn btn-whatsapp">
+          <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+        </a>
+        <a href="#contato" class="btn btn-primary">
+          <i class="fas fa-calendar-check"></i> Agendar Demonstração
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTATO ===== -->
+  <section class="section contato" id="contato">
+    <div class="container">
+      <div class="text-center section-header">
+        <span class="section-tag">Entre em contato</span>
+        <h2 class="section-title">Fale com um <span>consultor agora</span></h2>
+        <p class="section-subtitle">Nossa equipe está pronta para apresentar o TradingGNRE e montar o plano ideal para você.</p>
+      </div>
+      <div class="contato-grid">
+        <div class="contato-info">
+          <a href="https://wa.me/5562998536146" target="_blank">
+            <div class="contato-item">
+              <div class="contato-item-icon"><i class="fab fa-whatsapp"></i></div>
+              <div><div class="contato-item-label">WhatsApp</div><div class="contato-item-value">(62) 9 9853-6146</div></div>
+            </div>
+          </a>
+          <a href="tel:+5562998536146">
+            <div class="contato-item">
+              <div class="contato-item-icon"><i class="fas fa-phone"></i></div>
+              <div><div class="contato-item-label">Telefone</div><div class="contato-item-value">(62) 9 9853-6146</div></div>
+            </div>
+          </a>
+          <a href="mailto:comercial@tradingconsult.com.br">
+            <div class="contato-item">
+              <div class="contato-item-icon"><i class="fas fa-envelope"></i></div>
+              <div><div class="contato-item-label">E-mail</div><div class="contato-item-value">comercial@tradingconsult.com.br</div></div>
+            </div>
+          </a>
+          <div class="contato-item">
+            <div class="contato-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div><div class="contato-item-label">Endereço</div><div class="contato-item-value">R. Senador Jaime, 453 — Campinas, Goiânia - GO, 74425-010</div></div>
+          </div>
+        </div>
+
+        <form class="contato-form" id="contactForm" action="https://formsubmit.co/genilsonsantossousa26@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Novo contato TradingGNRE" />
+          <input type="hidden" name="_captcha" value="false" />
+          <div class="form-title">Agendar Demonstração Gratuita</div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nome completo</label>
+              <input type="text" name="nome" placeholder="Seu nome" required />
+            </div>
+            <div class="form-group">
+              <label>Empresa</label>
+              <input type="text" name="empresa" placeholder="Nome da empresa" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>E-mail</label>
+              <input type="email" name="email" placeholder="seu@email.com" required />
+            </div>
+            <div class="form-group">
+              <label>WhatsApp</label>
+              <input type="tel" name="whatsapp" placeholder="(62) 9 0000-0000" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Volume mensal de GNREs</label>
+            <select name="volume" required>
+              <option value="">Selecione uma opção</option>
+              <option>Até 100 GNREs/mês (Plano Bronze)</option>
+              <option>Até 500 GNREs/mês (Plano Prata)</option>
+              <option>Até 1.000 GNREs/mês (Plano Ouro)</option>
+              <option>Acima de 1.000 GNREs/mês</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mensagem (opcional)</label>
+            <textarea name="mensagem" placeholder="Conte um pouco sobre sua necessidade..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full btn-lg">
+            <i class="fas fa-envelope"></i> Enviar por e-mail
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="navbar-logo">
+            <img src="assets/images/logo.png" alt="TradingGNRE" class="logo-img" onerror="this.style.display='none'"/>
+            <div class="logo-text">Trading<span>GNRE</span></div>
+          </div>
+          <p>Solução inteligente para automação de GNREs. Rápido, seguro e integrado com SEFAZ e Banco do Brasil.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="footer-social"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/5562998536146" target="_blank" class="footer-social"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Produto</h4>
+          <ul>
+            <li><a href="#solucao">Solução</a></li>
+            <li><a href="#como-funciona">Como Funciona</a></li>
+            <li><a href="#beneficios">Benefícios</a></li>
+            <li><a href="#planos">Planos</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li><a href="#contato">Demo Gratuita</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="tel:+5562998536146">(62) 9 9853-6146</a></li>
+            <li><a href="mailto:comercial@tradingconsult.com.br">comercial@tradingconsult.com.br</a></li>
+            <li><a href="#">Goiânia — GO</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 <span>Trading Consultoria Empresarial LTDA</span> — CNPJ: 37.173.160/0001-42</p>
+        <p>Desenvolvido com ❤️ em <span>Goiânia - GO</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Flutuante -->
+  <a href="https://wa.me/5562998536146" target="_blank" class="whatsapp-float" title="Falar no WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Voltar ao Topo -->
+  <button class="back-top" id="backTop" title="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
